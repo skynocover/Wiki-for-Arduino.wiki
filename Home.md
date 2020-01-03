@@ -5,6 +5,7 @@
 - [接腳](接腳)
 - [LED燈](LED)
 - [電阻](電阻)
+- [伺服馬達](伺服馬達)
 
 ----
 
@@ -30,3 +31,9 @@ false == LOW
 - 如果沒辦法將資料寫入板子
 
 > sudo chmod a+rw /dev/ttyACM0
+
+----
+
+## 說明文件
+
+> [介紹硬體](http://epaper.gotop.com.tw/PDFSample/AEH004000.pdf)
